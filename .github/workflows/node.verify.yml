@@ -6,3 +6,5 @@ jobs:
   verify:
     # Shared proto-backed verification from gingur/devkit.
     uses: gingur/devkit/.github/workflows/toolchain.verify.yml@main
+    with:
+      runner: ${{ vars.RUNNER }}
